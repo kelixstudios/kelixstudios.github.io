@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hopnik: Orbit Hop · Kelix Studios</title>
+<meta name="description" content="Hopnik: Orbit Hop, a one-tap arcade game for Android by Kelix Studios. Tap to leave orbit and get caught by the next planet's ring.">
+<link rel="canonical" href="https://kelixstudios.github.io/hopnik/">
+<meta name="theme-color" content="#07051a">
+<meta property="og:title" content="Hopnik: Orbit Hop · Kelix Studios">
+<meta property="og:description" content="One tap to leave orbit. Get caught by the next planet's ring.">
+<meta property="og:image" content="https://kelixstudios.github.io/assets/hopnik-icon.png">
+<link rel="icon" href="../favicon.png">
+<link rel="preload" href="../assets/fonts/PressStart2P.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="bar">
+  <a class="mark" href="../" aria-label="Kelix Studios home">
+    <span class="swatch" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="mark-word">Kelix<small>STUDIOS</small></span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="./" aria-current="page">Hopnik</a>
+    <a class="wide" href="#studio">Studio</a>
+    <a href="mailto:kelixstudios@gmail.com">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="game-title">
+    <canvas id="attract" aria-label="Hopnik playing itself: a rocket hopping between planets. Click or tap to hop." role="img"></canvas>
+    <div class="hud" aria-hidden="true">
+      <span>Score<b id="hud-score">0</b></span>
+      <span class="best">Best<b id="hud-best">0</b></span>
+    </div>
+
+    <div class="hero-copy">
+      <img class="app-icon" src="../assets/hopnik-icon.png" width="76" height="76" alt="">
+      <p class="kicker">In closed testing · Android</p>
+      <h1 id="game-title">Hopnik<span>Orbit Hop</span></h1>
+      <p class="lede">One tap launches your rocket out of orbit. Cross the next planet's ring and it pulls you in. Miss them all and you're <em>lost in space</em>.</p>
+      <div class="actions">
+        <span class="btn soon">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M2 1h2v1h2v1h2v1h2v1h2v1h2v4h-2v1h-2v1H8v1H6v1H4v1H2z"/></svg>
+          <span>Google Play<small>Coming soon</small></span>
+        </span>
+        <a class="link-arrow" href="#how">How it plays ▾</a>
+      </div>
+    </div>
+
+    <p class="hint" id="hud-hint" aria-hidden="true"><span class="fine">Click</span><span class="coarse">Tap</span> the sky to hop</p>
+  </section>
+
+  <section class="section" id="how" aria-labelledby="how-title">
+    <div class="section-head"><h2 class="px" id="how-title">How it plays</h2><span class="rule" aria-hidden="true"></span></div>
+    <ol class="steps">
+      <li class="step">
+        <div class="shot frame"><img src="../assets/shots/hopnik-1.jpg" width="360" height="780" loading="lazy" alt="The rocket circling a teal planet, with two more planets above it."></div>
+        <div>
+          <h3>Orbit</h3>
+          <p>Your rocket circles the planet on its own. Watch where it's pointing.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="shot frame"><img src="../assets/shots/hopnik-2.jpg" width="360" height="780" loading="lazy" alt="The rocket flying in a straight line between two planets."></div>
+        <div>
+          <h3>Tap</h3>
+          <p>One tap fires it off in a straight line, the way it was facing.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="shot frame"><img src="../assets/shots/hopnik-3.jpg" width="360" height="780" loading="lazy" alt="The rocket caught in orbit around a purple planet."></div>
+        <div>
+          <h3>Catch</h3>
+          <p>Cross the next ring and you're in orbit again. Land on the gold dashed line for a <strong>perfect</strong>; perfects in a row build a combo.</p>
+        </div>
+      </li>
+    </ol>
+
+    <div class="ends frame">
+      <h3 class="px">Run over if you</h3>
+      <ul>
+        <li>miss every ring</li>
+        <li>fly into a planet</li>
+        <li>hit drifting debris</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="studio" aria-labelledby="studio-title">
+    <div class="section-head"><h2 class="px" id="studio-title">The studio</h2><span class="rule" aria-hidden="true"></span></div>
+    <div class="studio">
+      <div>
+        <p>Kelix Studios makes small arcade games for phones: one idea, short runs, and a reason to tap once more.</p>
+        <p>Hopnik is our first. It plays offline, has no accounts, and keeps your best score on your phone.</p>
+      </div>
+      <div class="contact frame">
+        <span class="px">Say hello</span>
+        <a href="mailto:kelixstudios@gmail.com">kelixstudios@gmail.com</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <span>© 2026 Kelix Studios</span>
+    <span><a href="privacy/">Hopnik privacy policy</a> · <a href="../assets/fonts/OFL-PressStart2P.txt">Press Start 2P</a> font, SIL Open Font License</span>
+  </div>
+</footer>
+
+<script src="../js/attract.js" defer></script>
+</body>
+</html>
